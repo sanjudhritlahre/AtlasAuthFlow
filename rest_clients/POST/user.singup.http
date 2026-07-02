@@ -1,0 +1,8 @@
+POST http://localhost:8000/user/singup
+Content-Type: application/json
+
+{
+    "name" : "Sanju Dhritalahre",
+    "email" : "sanjudhritlahre@zohomail.in",
+    "password" : "S@nju2026"
+}

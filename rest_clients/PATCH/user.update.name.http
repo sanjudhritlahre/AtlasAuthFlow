@@ -1,0 +1,7 @@
+PATCH http://localhost:8000/user
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTQ2M2JkMmRlYzI3ODU4Zjk3OTI5YTciLCJuYW1lIjoiU2FuanUgRGhyaXRhbGFocmUiLCJlbWFpbCI6InNhbmp1ZGhyaXRsYWhyZUB6b2hvbWFpbC5pbiIsImlhdCI6MTc4Mjk5MDY5M30.1VM2byMM6_kdCWjvMLxfbqfpRSwisk30FjYy6Y3Ro84
+Content-Type: application/json
+
+{
+    "name" : "Mohit Sahu"
+}
